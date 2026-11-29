@@ -1,6 +1,6 @@
 {
   "name": "com.asseteka.assetmanager",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "displayName": "Asseteka Asset Manager",
   "description": "Access your Asseteka library inside the Unity Editor on Windows.",
   "changelogUrl": "https://github.com/Cidonix/asseteka-asset-manager-upm/releases",
@@ -17,6 +17,6 @@
     "url": "https://asseteka.com/"
   },
   "_upm": {
-    "changelog": "- Fixed slow archive downloads by running transfers and integrity checks independently of editor updates.\n- Fixed a cancellation error that could appear when stopping an in-progress download.\n- Reduced progress updates during large downloads to keep the editor responsive."
+    "changelog": "- My Assets now shows the UPM version installed in the current project on the asset row.\n- The version label refreshes when Unity registers an install, update, or removal."
   }
 }

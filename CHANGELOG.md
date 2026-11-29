@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.7]
+
+- My Assets now shows the UPM version installed in the current project on the asset row.
+- The version label refreshes when Unity registers an install, update, or removal.
+
 ## [1.0.6]
 
 - Fixed slow archive downloads by running transfers and integrity checks independently of editor updates.
