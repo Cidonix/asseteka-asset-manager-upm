@@ -1,6 +1,6 @@
 {
   "name": "com.asseteka.assetmanager",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "displayName": "Asseteka Asset Manager",
   "description": "Access your Asseteka library inside the Unity Editor on Windows.",
   "changelogUrl": "https://github.com/Cidonix/asseteka-asset-manager-upm/releases",
@@ -17,6 +17,6 @@
     "url": "https://asseteka.com/"
   },
   "_upm": {
-    "changelog": "- Fixed My Assets asking you to sign in again after closing and reopening the window. Your saved session and library now restore automatically.\n- Closing the window while the session is being renewed preserves your sign-in for the next open."
+    "changelog": "- Fixed slow archive downloads by running transfers and integrity checks independently of editor updates.\n- Fixed a cancellation error that could appear when stopping an in-progress download.\n- Reduced progress updates during large downloads to keep the editor responsive."
   }
 }

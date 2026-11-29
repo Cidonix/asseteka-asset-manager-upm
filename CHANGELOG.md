@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.6]
+
+- Fixed slow archive downloads by running transfers and integrity checks independently of editor updates.
+- Fixed a cancellation error that could appear when stopping an in-progress download.
+- Reduced progress updates during large downloads to keep the editor responsive.
+
 ## [1.0.5]
 
 - Fixed My Assets asking you to sign in again after closing and reopening the window. Your saved session and library now restore automatically.
