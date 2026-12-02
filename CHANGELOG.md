@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.11]
+
+- New UPM installs use a short, readable path such as `AssetekaPackages/com.cidonix.unibridge/com.cidonix.unibridge-1.1.0.tgz`.
+- UPM and ZIP installation records are stored in `AssetekaPackages/` at the project root. The manager can read records from previous layouts.
+- Reinstalling a verified UPM release can register it from the new path while retaining the previous archive. Archive integrity is checked before installation.
+
 ## [1.0.10]
 
 - My Assets shows the installed version next to the asset name when verified, or the available release version before installation.

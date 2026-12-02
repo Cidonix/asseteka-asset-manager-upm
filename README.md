@@ -43,6 +43,6 @@ Asseteka Asset Manager runs in the Unity Editor on Windows x64. The compatibilit
 | --- | --- |
 | Unity 2022 | `2022.3.62f3` |
 | Unity 2023 | `2023.1.22f1`, `2023.2.22f1` |
-| Unity 6 | `6000.0.85f2`, `6000.1.17f1`, `6000.2.15f1`, `6000.3.29f1`, `6000.4.12f1`, `6000.5.11f1`, `6000.6.10f1` |
+| Unity 6 | `6000.0.85f2`, `6000.1.17f1`, `6000.2.15f1`, `6000.3.29f1`, `6000.4.12f1`, `6000.5.11f1`, `6000.6.11f1` |
 
 For help with your account or asset library, [contact Asseteka support](https://asseteka.com/support).

@@ -1,6 +1,6 @@
 {
   "name": "com.asseteka.assetmanager",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "displayName": "Asseteka Asset Manager",
   "description": "Access your Asseteka library inside the Unity Editor on Windows.",
   "changelogUrl": "https://github.com/Cidonix/asseteka-asset-manager-upm/releases",
@@ -17,6 +17,6 @@
     "url": "https://asseteka.com/"
   },
   "_upm": {
-    "changelog": "- My Assets shows the installed version next to the asset name when verified, or the available release version before installation.\n- A yellow **Update** badge shows the newer compatible version the account can download, including a verified earlier release when the latest published version is unavailable.\n- **Installed** and **Not Installed** stay in the same upper position. An available update appears directly below."
+    "changelog": "- New UPM installs use a short, readable path such as `AssetekaPackages/com.cidonix.unibridge/com.cidonix.unibridge-1.1.0.tgz`.\n- UPM and ZIP installation records are stored in `AssetekaPackages/` at the project root. The manager can read records from previous layouts.\n- Reinstalling a verified UPM release can register it from the new path while retaining the previous archive. Archive integrity is checked before installation."
   }
 }
