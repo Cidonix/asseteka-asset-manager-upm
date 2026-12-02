@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.9]
+
+- My Assets shows **Installed** or **Not Installed** for the current Unity project, with a **UPM** or **Asset** format badge. Installed UPM packages show their current version.
+- New UPM installs use readable folders and filenames, such as `AssetekaPackages/com.cidonix.unibridge/…/com.cidonix.unibridge-1.1.0.tgz`.
+- Existing UPM installations keep their original archive paths.
+
 ## [1.0.7]
 
 - My Assets now shows the UPM version installed in the current project on the asset row.
