@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.10]
+
+- My Assets shows the installed version next to the asset name when verified, or the available release version before installation.
+- A yellow **Update** badge shows the newer compatible version the account can download, including a verified earlier release when the latest published version is unavailable.
+- **Installed** and **Not Installed** stay in the same upper position. An available update appears directly below.
+
 ## [1.0.9]
 
 - My Assets shows **Installed** or **Not Installed** for the current Unity project, with a **UPM** or **Asset** format badge. Installed UPM packages show their current version.
