@@ -1,6 +1,6 @@
 {
   "name": "com.asseteka.assetmanager",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "displayName": "Asseteka Asset Manager",
   "description": "Access your Asseteka library inside the Unity Editor on Windows.",
   "changelogUrl": "https://github.com/Cidonix/asseteka-asset-manager-upm/releases",
@@ -17,6 +17,6 @@
     "url": "https://asseteka.com/"
   },
   "_upm": {
-    "changelog": "- Retains support for signed Unity packages from 1.0.13. Unity receives the original archive for signature verification.\n- See the installed Asset Manager version next to the Asseteka logo.\n- Closing the Unity package picker allows another import without a recovery prompt.\n- Remove a cached download without removing files from your project, then download the latest archive.\n- Search and sorting stay above the asset list. Asset details start at the top of the right pane."
+    "changelog": "- The Import Unity Package window now shows the product title and the downloaded version, for example SuperTween Pro v1.0.0. Capitalization, spacing and version dots are preserved.\n- Only the temporary file name changes. The original archive, signature, SHA-256 and download cache stay unchanged."
   }
 }

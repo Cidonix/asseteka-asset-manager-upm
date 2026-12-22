@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.16]
+
+- The Import Unity Package window now shows the product title and the downloaded version, for example SuperTween Pro v1.0.0. Capitalization, spacing and version dots are preserved.
+- Only the temporary file name changes. The original archive, signature, SHA-256 and download cache stay unchanged.
+
 ## [1.0.15]
 
 - Retains support for signed Unity packages from 1.0.13. Unity receives the original archive for signature verification.
