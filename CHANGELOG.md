@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.15]
+
+- Retains support for signed Unity packages from 1.0.13. Unity receives the original archive for signature verification.
+- See the installed Asset Manager version next to the Asseteka logo.
+- Closing the Unity package picker allows another import without a recovery prompt.
+- Remove a cached download without removing files from your project, then download the latest archive.
+- Search and sorting stay above the asset list. Asset details start at the top of the right pane.
+
 ## [1.0.13]
 
 - Import signed `.unitypackage` files exported by Unity 6.6 and later. Asset Manager checks the archive and passes the original signed file to Unity for signature verification.

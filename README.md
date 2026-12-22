@@ -35,7 +35,9 @@ ZIP import lets you choose a folder and files. A `.unitypackage` opens Unity's i
 The **Overview**, **Releases**, and **Images** tabs show the asset description, release history, and published previews.
 Full galleries and release notes require the updated Asseteka Customer API. Earlier servers provide the release list and the cover image when available.
 
-Use **Load more** to add assets to the current list. The footer shows how many are displayed and how many remain. If a ZIP or Unity package import was interrupted, its recovery actions appear in the asset details. **Import recovery** lists unfinished imports across the project, including when you are signed out.
+Use **Load more** to add assets to the current list. The footer shows how many are displayed and how many remain. Close the Unity import window to cancel, then select **Import** to reopen it. Asseteka checks the result automatically. If a ZIP import is interrupted, select that asset to resume or undo the operation.
+
+**Remove from cache** removes the selected download from this account's shared local cache. It leaves installed files and project archives in place. Select **Download** to fetch the current file again, even when the version number is unchanged.
 
 ## Compatibility
 
