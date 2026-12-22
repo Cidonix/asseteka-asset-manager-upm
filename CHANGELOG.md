@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.17]
+
+- My Assets now shows the entire cover in each library row, preserving its original aspect ratio without cropping or stretching.
+
 ## [1.0.16]
 
 - The Import Unity Package window now shows the product title and the downloaded version, for example SuperTween Pro v1.0.0. Capitalization, spacing and version dots are preserved.
