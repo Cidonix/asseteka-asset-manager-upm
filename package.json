@@ -1,6 +1,6 @@
 {
   "name": "com.asseteka.assetmanager",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "displayName": "Asseteka Asset Manager",
   "description": "Access your Asseteka library inside the Unity Editor on Windows.",
   "changelogUrl": "https://github.com/Cidonix/asseteka-asset-manager-upm/releases",
@@ -17,6 +17,6 @@
     "url": "https://asseteka.com/"
   },
   "_upm": {
-    "changelog": "- My Assets now shows the entire cover in each library row, preserving its original aspect ratio without cropping or stretching."
+    "changelog": "- Search the entire library as you type. Clear Search to restore all assets.\n- Click the Asseteka logo to open the store. Removed the separate store toolbar to give the library more space."
   }
 }

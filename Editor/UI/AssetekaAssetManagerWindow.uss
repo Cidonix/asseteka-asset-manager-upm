@@ -1,3 +1,33 @@
+.asseteka-store-link {
+    width: 127px;
+    height: 32px;
+    align-self: flex-start;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    background-color: transparent;
+    background-image: none;
+    overflow: visible;
+    cursor: link;
+}
+
+.asseteka-store-glow {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 150ms;
+}
+
+.asseteka-store-link:hover .asseteka-store-glow,
+.asseteka-store-link:focus .asseteka-store-glow {
+    opacity: 1;
+}
+
 .asseteka-brand {
     width: 127px;
     height: 32px;
@@ -139,11 +169,6 @@
 .asseteka-connection-server {
     width: 180px;
     flex-shrink: 0;
-}
-
-.asseteka-control-spacer {
-    flex-grow: 1;
-    min-width: 12px;
 }
 
 .asseteka-feedback {

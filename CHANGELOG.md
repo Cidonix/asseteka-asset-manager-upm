@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.18]
+
+- Search the entire library as you type. Clear Search to restore all assets.
+- Click the Asseteka logo to open the store. Removed the separate store toolbar to give the library more space.
+
 ## [1.0.17]
 
 - My Assets now shows the entire cover in each library row, preserving its original aspect ratio without cropping or stretching.
