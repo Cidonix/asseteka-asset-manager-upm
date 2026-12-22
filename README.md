@@ -24,6 +24,8 @@ also provides a signed tarball for manual installation.
 
 ## Open your library
 
+My Assets checks for changes once per Unity Editor session after sign-in. Use **Refresh** to check again.
+
 1. In Unity, choose **Window > Asseteka > My Assets**.
 2. Click **Sign in with browser**, sign in to your Asseteka account and select **Connect Unity**.
 3. Return to Unity, select an asset and click **Download**. Once the package is verified, choose **Import [version] to project** for ZIP and `.unitypackage` files, or **Install [version] to project** or **Update to [version]** for UPM.
@@ -43,6 +45,7 @@ Asseteka Asset Manager runs in the Unity Editor on Windows x64. The compatibilit
 | --- | --- |
 | Unity 2022 | `2022.3.62f3` |
 | Unity 2023 | `2023.1.22f1`, `2023.2.22f1` |
-| Unity 6 | `6000.0.85f2`, `6000.1.17f1`, `6000.2.15f1`, `6000.3.29f1`, `6000.4.12f1`, `6000.5.11f1`, `6000.6.11f1` |
+| Unity 6 | `6000.0.85f2`, `6000.1.17f1`, `6000.2.15f1`, `6000.3.31f1`, `6000.4.12f1`, `6000.5.11f1`, `6000.6.12f1`, `6000.7.1f1` |
+| Unity 7 beta | `7000.0.0b2` |
 
 For help with your account or asset library, [contact Asseteka support](https://asseteka.com/support).

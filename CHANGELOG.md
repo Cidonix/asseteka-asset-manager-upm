@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.12]
+
+- My Assets checks for new purchases and updates the first time you open it after starting a Unity project.
+- Your saved library stays available during the check. Reopening the window uses the saved list. Select Refresh to check again at any time.
+- Added a separate Editor assembly for Unity 7 beta to support the new UI Toolkit module layout.
+
 ## [1.0.11]
 
 - New UPM installs use a short, readable path such as `AssetekaPackages/com.cidonix.unibridge/com.cidonix.unibridge-1.1.0.tgz`.
