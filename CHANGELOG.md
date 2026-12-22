@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.13]
+
+- Import signed `.unitypackage` files exported by Unity 6.6 and later. Asset Manager checks the archive and passes the original signed file to Unity for signature verification.
+- Existing unsigned asset packages remain supported.
+
 ## [1.0.12]
 
 - My Assets checks for new purchases and updates the first time you open it after starting a Unity project.

@@ -1,6 +1,6 @@
 {
   "name": "com.asseteka.assetmanager",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "displayName": "Asseteka Asset Manager",
   "description": "Access your Asseteka library inside the Unity Editor on Windows.",
   "changelogUrl": "https://github.com/Cidonix/asseteka-asset-manager-upm/releases",
@@ -17,6 +17,6 @@
     "url": "https://asseteka.com/"
   },
   "_upm": {
-    "changelog": "- My Assets checks for new purchases and updates the first time you open it after starting a Unity project.\n- Your saved library stays available during the check. Reopening the window uses the saved list. Select Refresh to check again at any time.\n- Added a separate Editor assembly for Unity 7 beta to support the new UI Toolkit module layout."
+    "changelog": "- Import signed `.unitypackage` files exported by Unity 6.6 and later. Asset Manager checks the archive and passes the original signed file to Unity for signature verification.\n- Existing unsigned asset packages remain supported."
   }
 }
